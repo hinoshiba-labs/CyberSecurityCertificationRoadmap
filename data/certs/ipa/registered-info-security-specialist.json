@@ -16,13 +16,13 @@
   "japan_only": true,
   "official": {
     "exam_url": "https://www.ipa.go.jp/shiken/kubun/sc.html",
-    "fetched_at": "2026-05-02"
+    "fetched_at": "2026-12-06"
   },
   "logistics": {
     "cost_usd": 50,
     "cost_local": "JPY 7,500 exam fee; JPY 19,000 initial registration; mandatory ongoing training fees thereafter",
-    "format": "National statutory exam (twice yearly): multiple-choice AM + descriptive PM",
-    "duration_min": 270,
+    "format": "SC exam (CBT) (both FY2026 rounds); A and B in separate windows (90 + 150 min, excluding A's 10-min break)",
+    "duration_min": 240,
     "languages": [
       "ja"
     ],
@@ -113,6 +113,21 @@
     {
       "type": "regulator",
       "url": "https://www.ipa.go.jp/jinzai/riss/"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc-cbt.html",
+      "name": "IPA CBT format and exam durations"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+      "name": "IPA FY2026 CBT examination windows"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/mousikomi/schedule.html",
+      "name": "IPA examination schedule"
     }
   ],
   "evaluation": {

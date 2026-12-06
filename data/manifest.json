@@ -862,27 +862,27 @@
     {
       "id": "ipa.ap",
       "path": "certs/ipa/ap.json",
-      "sha": "dbe8d3cc17310fdd"
+      "sha": "5342c2fca882c71a"
     },
     {
       "id": "ipa.au",
       "path": "certs/ipa/au.json",
-      "sha": "224e0a1684fef6e3"
+      "sha": "4d0dbe11601878d6"
     },
     {
       "id": "ipa.db",
       "path": "certs/ipa/db.json",
-      "sha": "e10cf257215e4073"
+      "sha": "e99d41a3f0e08533"
     },
     {
       "id": "ipa.es",
       "path": "certs/ipa/es.json",
-      "sha": "7cd8dffd71542000"
+      "sha": "36f622b9a56ce712"
     },
     {
       "id": "ipa.fe",
       "path": "certs/ipa/fe.json",
-      "sha": "c07e5997899f2207"
+      "sha": "def90f2ace0a3915"
     },
     {
       "id": "ipa.ip",
@@ -892,42 +892,42 @@
     {
       "id": "ipa.nw",
       "path": "certs/ipa/nw.json",
-      "sha": "b3aeef3fd56f6653"
+      "sha": "a54d4b47981fcb2d"
     },
     {
       "id": "ipa.pm",
       "path": "certs/ipa/pm.json",
-      "sha": "a79fa294223e0d56"
+      "sha": "a02479bcb1a716cf"
     },
     {
       "id": "ipa.riss",
       "path": "certs/ipa/registered-info-security-specialist.json",
-      "sha": "148d1ddc713f779c"
+      "sha": "859944fc249bc82f"
     },
     {
       "id": "ipa.sa",
       "path": "certs/ipa/sa.json",
-      "sha": "417c9839adb8b018"
+      "sha": "718fb57d75419f6d"
     },
     {
       "id": "ipa.sc",
       "path": "certs/ipa/sc.json",
-      "sha": "efc5c2393b5b5425"
+      "sha": "9f011b524814cd81"
     },
     {
       "id": "ipa.sg",
       "path": "certs/ipa/sg.json",
-      "sha": "155689810d30f613"
+      "sha": "aa35bbb067703222"
     },
     {
       "id": "ipa.sm",
       "path": "certs/ipa/sm.json",
-      "sha": "ae5627a374e47774"
+      "sha": "1938dbcf0056faac"
     },
     {
       "id": "ipa.st",
       "path": "certs/ipa/st.json",
-      "sha": "9a0fb036678d715c"
+      "sha": "209489db410aff42"
     },
     {
       "id": "isa.iec-62443-cf",

@@ -13,12 +13,12 @@
   "japan_only": true,
   "official": {
     "exam_url": "https://www.ipa.go.jp/shiken/kubun/pm.html",
-    "fetched_at": "2026-05-02"
+    "fetched_at": "2026-12-06"
   },
   "logistics": {
     "cost_local": "JPY 7,500",
-    "format": "National statutory paper exam, once yearly (October)",
-    "duration_min": 270,
+    "format": "National statutory CBT (second FY2026 round); A and B in separate windows (90 + 210 min, excluding a 10-min break in each)",
+    "duration_min": 300,
     "languages": [
       "ja"
     ],
@@ -83,6 +83,21 @@
     {
       "type": "regulator",
       "url": "https://www.meti.go.jp/policy/it_policy/jinzai/"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc-cbt.html",
+      "name": "IPA CBT format and exam durations"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+      "name": "IPA FY2026 CBT examination windows"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/mousikomi/schedule.html",
+      "name": "IPA examination schedule"
     }
   ],
   "evaluation": {

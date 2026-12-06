@@ -15,12 +15,12 @@
   "japan_only": true,
   "official": {
     "exam_url": "https://www.ipa.go.jp/shiken/kubun/fe.html",
-    "fetched_at": "2026-05-02"
+    "fetched_at": "2026-12-06"
   },
   "logistics": {
     "cost_local": "JPY 7,500",
-    "format": "National statutory CBT (year-round)",
-    "duration_min": 290,
+    "format": "National statutory CBT (year-round); Topic A: 90 min, Topic B: 100 min",
+    "duration_min": 190,
     "questions": 80,
     "languages": [
       "ja"
@@ -91,6 +91,11 @@
     {
       "type": "regulator",
       "url": "https://www.meti.go.jp/policy/it_policy/jinzai/"
+    },
+    {
+      "type": "official",
+      "url": "https://www.ipa.go.jp/shiken/mousikomi/schedule.html",
+      "name": "IPA examination schedule"
     }
   ],
   "evaluation": {
